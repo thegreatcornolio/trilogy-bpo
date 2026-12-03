@@ -1,5 +1,5 @@
-# web.trilogybpo.com is not a public marketing surface.
-# Do not crawl, index, or use this host for search / AEO / GEO.
+# web.trilogybpo.com — PRIVATE / NON-INDEXABLE HOST (v2)
+# Not a public marketing site. Do not crawl or index.
 
 User-agent: *
 Disallow: /
@@ -11,6 +11,12 @@ User-agent: Googlebot-Image
 Disallow: /
 
 User-agent: Bingbot
+Disallow: /
+
+User-agent: DuckDuckBot
+Disallow: /
+
+User-agent: Slurp
 Disallow: /
 
 User-agent: GPTBot
